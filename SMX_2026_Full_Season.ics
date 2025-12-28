@@ -1,0 +1,202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SMX 2026 Full Season//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+SUMMARY:Anaheim 1 — Supercross
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+LOCATION:Angel Stadium, Anaheim, CA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Diego — Supercross
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+LOCATION:Snapdragon Stadium, San Diego, CA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anaheim 2 — Supercross
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+LOCATION:Angel Stadium, Anaheim, CA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Houston — Supercross
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+LOCATION:NRG Stadium, Houston, TX
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Glendale — Supercross
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+LOCATION:State Farm Stadium, Glendale, AZ
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Seattle — Supercross
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+LOCATION:Lumen Field, Seattle, WA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arlington — Supercross
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+LOCATION:AT&T Stadium, Arlington, TX
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daytona — Supercross
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+LOCATION:Daytona Intl Speedway, Daytona Beach, FL
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Indianapolis — Supercross
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+LOCATION:Lucas Oil Stadium, Indianapolis, IN
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Birmingham — Supercross
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+LOCATION:Protective Stadium, Birmingham, AL
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Detroit — Supercross
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+LOCATION:Ford Field, Detroit, MI
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:St. Louis — Supercross
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+LOCATION:The Dome at America’s Center, St. Louis, MO
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nashville — Supercross
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+LOCATION:Nissan Stadium, Nashville, TN
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cleveland — Supercross
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+LOCATION:Huntington Bank Field, Cleveland, OH
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Philadelphia — Supercross
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+LOCATION:Lincoln Financial Field, Philadelphia, PA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Denver — Supercross
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+LOCATION:Empower Field at Mile High, Denver, CO
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Salt Lake City — Supercross
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+LOCATION:Rice-Eccles Stadium, Salt Lake City, UT
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fox Raceway National — Pro Motocross
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+LOCATION:Fox Raceway, Pala, CA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hangtown Classic — Pro Motocross
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+LOCATION:Hangtown, Sacramento, CA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Thunder Valley National — Pro Motocross
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+LOCATION:Thunder Valley MX Park, Lakewood, CO
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:High Point National — Pro Motocross
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+LOCATION:High Point Raceway, Mount Morris, PA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RedBud National — Pro Motocross
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+LOCATION:RedBud MX, Buchanan, MI
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Southwick National — Pro Motocross
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+LOCATION:The Wick 338, Southwick, MA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spring Creek National — Pro Motocross
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+LOCATION:Spring Creek MX Park, Millville, MN
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Washougal National — Pro Motocross
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+LOCATION:Washougal MX Park, Washougal, WA
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unadilla National — Pro Motocross
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+LOCATION:Unadilla MX, New Berlin, NY
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Budds Creek National — Pro Motocross
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+LOCATION:Budds Creek MX Park, Mechanicsville, MD
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ironman National — Pro Motocross
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+LOCATION:Ironman Raceway, Crawfordsville, IN
+DESCRIPTION:2026 SMX World Championship — Supercross & Pro Motocross
+END:VEVENT
+END:VCALENDAR
